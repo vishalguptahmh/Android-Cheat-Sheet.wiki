@@ -2,8 +2,7 @@ Welcome to the Android-Cheat-Sheet wiki!
 ***
 
 ## Highlight a or many keyword in TextView
-
-![HightLight Keyword in TextView](https://github.com/vishalguptahmh/Android-Cheat-Sheet/blob/master/Images/hightlightword.jpg width="480" height="800")
+<img src="https://github.com/vishalguptahmh/Android-Cheat-Sheet/blob/master/Images/hightlightword.jpg" width="35%">.
 
 [FileLink](https://github.com/vishalguptahmh/Android-Cheat-Sheet/blob/master/HighLightWordInTextView.java)
 
