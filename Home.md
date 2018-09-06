@@ -1,5 +1,4 @@
-Welcome to the Android-Cheat-Sheet wiki!
-***
+
 
 ## Highlight a or many keyword in TextView
 <img src="https://github.com/vishalguptahmh/Android-Cheat-Sheet/blob/master/Images/hightlightword.jpg" width="35%">.
