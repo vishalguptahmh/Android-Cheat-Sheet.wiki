@@ -17,3 +17,11 @@ String[] hightlightwords={"following"};
   textView.setText(modifiedString);
 
 ```
+
+## pinch zoom image in android
+<img src="https://github.com/vishalguptahmh/Android-Cheat-Sheet/blob/master/Images/imagepinchzoom.gif" width="35%">.
+
+
+[FileLink](https://github.com/vishalguptahmh/Android-Cheat-Sheet/blob/master/ImageZoomActivity.java)
+
+
